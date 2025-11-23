@@ -1,0 +1,17 @@
+<html>
+    <head>
+        <title>Simple Multiplication </title>
+    </head>
+    <body>
+        <center>
+            <h1 style="color: green;">Example Of Multiplication</h1>
+            <h3>Example 1</h3>
+            <p>input1 = 999</p>
+            <p>input2 = 46639999999 </p>
+            <script>
+                var result = function (a,b) {return a * b} ;
+                document.write(result(999,46639999999));
+            </script>
+        </center>
+    </body>
+</html>
